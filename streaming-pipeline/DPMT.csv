@@ -1,0 +1,31 @@
+DEP_ID,DEP_NAME,DEP_DES,DEP_LOC,DEP_TYPE
+1,Cardiology,Cardiology department — provides specialized services to patients and staff.,Basement,MED
+2,General Surgery,General Surgery department — provides specialized services to patients and staff.,Floor 3,MED
+3,Pediatrics,Pediatrics department — provides specialized services to patients and staff.,Floor 3,MED
+4,Orthopedics,Orthopedics department — provides specialized services to patients and staff.,Floor 3,MED
+5,Neurology,Neurology department — provides specialized services to patients and staff.,Floor 3,MED
+6,Radiology,Radiology department — provides specialized services to patients and staff.,Basement,MED
+7,General Medicine,General Medicine department — provides specialized services to patients and staff.,Ground Floor,MED
+8,Anesthesiology,Anesthesiology department — provides specialized services to patients and staff.,Floor 4,MED
+9,Gastroenterology,Gastroenterology department — provides specialized services to patients and staff.,Basement,MED
+10,Nephrology,Nephrology department — provides specialized services to patients and staff.,Floor 4,MED
+11,Oncology,Oncology department — provides specialized services to patients and staff.,Ground Floor,MED
+12,Psychiatry,Psychiatry department — provides specialized services to patients and staff.,Floor 2,MED
+13,Dermatology,Dermatology department — provides specialized services to patients and staff.,Floor 3,MED
+14,Ophthalmology,Ophthalmology department — provides specialized services to patients and staff.,Ground Floor,MED
+15,ENT,ENT department — provides specialized services to patients and staff.,Ground Floor,MED
+16,Obstetrics & Gynecology,Obstetrics & Gynecology department — provides specialized services to patients and staff.,Floor 3,MED
+17,ICU,ICU department — provides specialized services to patients and staff.,Basement,MED
+18,Emergency Medicine,Emergency Medicine department — provides specialized services to patients and staff.,Floor 3,MED
+19,Pharmacy,Pharmacy department — provides specialized services to patients and staff.,Ground Floor,OPS
+20,Laboratory,Laboratory department — provides specialized services to patients and staff.,Floor 2,OPS
+21,Radiology Imaging,Radiology Imaging department — provides specialized services to patients and staff.,Floor 1,OPS
+22,Physiotherapy,Physiotherapy department — provides specialized services to patients and staff.,Floor 1,OPS
+23,Human Resources,Human Resources department — provides specialized services to patients and staff.,Floor 1,ADM
+24,Finance & Accounting,Finance & Accounting department — provides specialized services to patients and staff.,Floor 1,ADM
+25,Hospital Administration,Hospital Administration department — provides specialized services to patients and staff.,Basement,ADM
+26,IT Department,IT Department department — provides specialized services to patients and staff.,Floor 3,ADM
+27,Medical Records,Medical Records department — provides specialized services to patients and staff.,Floor 4,ADM
+28,Security,Security department — provides specialized services to patients and staff.,Floor 4,SUP
+29,Maintenance,Maintenance department — provides specialized services to patients and staff.,Floor 4,SUP
+30,Housekeeping,Housekeeping department — provides specialized services to patients and staff.,Basement,SUP

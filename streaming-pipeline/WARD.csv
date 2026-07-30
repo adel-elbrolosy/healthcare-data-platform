@@ -1,0 +1,71 @@
+WARD_ID,DEP_ID,WARD_NAME,WTYPE_CD,TOT_BEDS,FLOOR,GEN_REST
+1,11,Ward A-GEN,GEN,20,Floor 1,N
+2,13,Ward B-PED,PED,30,Floor 1,N
+3,15,Ward C-PED,PED,10,Ground Floor,M
+4,5,Ward D-CCU,CCU,24,Floor 1,N
+5,3,Ward E-PED,PED,24,Floor 2,F
+6,16,Ward F-ICU,ICU,20,Floor 4,N
+7,11,Ward G-ISO,ISO,30,Floor 4,N
+8,18,Ward H-GEN,GEN,24,Floor 4,N
+9,4,Ward I-GEN,GEN,10,Ground Floor,F
+10,2,Ward J-MAT,MAT,24,Floor 4,N
+11,12,Ward K-MAT,MAT,24,Ground Floor,M
+12,13,Ward L-GEN,GEN,20,Ground Floor,F
+13,18,Ward M-ISO,ISO,20,Floor 2,N
+14,5,Ward N-ISO,ISO,20,Floor 3,N
+15,11,Ward O-ICU,ICU,24,Basement,N
+16,1,Ward P-GEN,GEN,15,Floor 1,N
+17,17,Ward Q-ISO,ISO,24,Floor 3,N
+18,2,Ward R-CCU,CCU,15,Floor 3,N
+19,18,Ward S-GEN,GEN,20,Floor 1,N
+20,6,Ward T-MAT,MAT,10,Floor 4,N
+21,11,Ward U-GEN,GEN,20,Ground Floor,N
+22,7,Ward V-GEN,GEN,15,Ground Floor,N
+23,5,Ward W-GEN,GEN,20,Ground Floor,N
+24,14,Ward X-ISO,ISO,15,Floor 3,M
+25,14,Ward Y-GEN,GEN,24,Floor 4,N
+26,10,Ward Z-GEN,GEN,30,Floor 4,F
+27,3,Ward A-GEN,GEN,30,Basement,N
+28,5,Ward B-CCU,CCU,10,Basement,N
+29,8,Ward C-CCU,CCU,10,Basement,N
+30,3,Ward D-GEN,GEN,10,Ground Floor,N
+31,9,Ward E-GEN,GEN,24,Floor 2,N
+32,3,Ward F-ISO,ISO,15,Floor 4,N
+33,5,Ward G-MAT,MAT,15,Ground Floor,F
+34,11,Ward H-GEN,GEN,24,Floor 4,N
+35,2,Ward I-PED,PED,15,Floor 3,N
+36,17,Ward J-GEN,GEN,20,Floor 1,N
+37,11,Ward K-GEN,GEN,24,Floor 3,M
+38,8,Ward L-CCU,CCU,30,Ground Floor,N
+39,16,Ward M-ICU,ICU,10,Floor 2,M
+40,15,Ward N-MAT,MAT,24,Basement,N
+41,13,Ward O-ISO,ISO,30,Floor 1,N
+42,4,Ward P-PED,PED,20,Floor 3,N
+43,3,Ward Q-PED,PED,10,Ground Floor,N
+44,3,Ward R-PED,PED,30,Floor 3,N
+45,7,Ward S-GEN,GEN,15,Basement,N
+46,11,Ward T-GEN,GEN,24,Floor 3,N
+47,5,Ward U-PED,PED,15,Basement,N
+48,6,Ward V-GEN,GEN,24,Floor 1,N
+49,11,Ward W-PED,PED,30,Basement,N
+50,15,Ward X-GEN,GEN,24,Floor 3,N
+51,14,Ward Y-PED,PED,15,Basement,F
+52,8,Ward Z-ISO,ISO,20,Ground Floor,F
+53,10,Ward A-GEN,GEN,20,Floor 3,N
+54,3,Ward B-GEN,GEN,20,Floor 2,N
+55,12,Ward C-ICU,ICU,10,Floor 3,N
+56,16,Ward D-ISO,ISO,24,Floor 1,N
+57,5,Ward E-PED,PED,24,Ground Floor,N
+58,15,Ward F-ICU,ICU,20,Basement,N
+59,11,Ward G-ICU,ICU,20,Floor 4,N
+60,2,Ward H-PED,PED,30,Floor 4,N
+61,6,Ward I-PED,PED,15,Floor 4,M
+62,2,Ward J-GEN,GEN,20,Ground Floor,N
+63,3,Ward K-GEN,GEN,20,Floor 2,N
+64,11,Ward L-ICU,ICU,30,Floor 1,N
+65,10,Ward M-CCU,CCU,24,Floor 3,M
+66,12,Ward N-ICU,ICU,24,Basement,N
+67,18,Ward O-MAT,MAT,10,Basement,M
+68,4,Ward P-GEN,GEN,10,Floor 4,M
+69,12,Ward Q-GEN,GEN,20,Basement,N
+70,5,Ward R-PED,PED,30,Ground Floor,N

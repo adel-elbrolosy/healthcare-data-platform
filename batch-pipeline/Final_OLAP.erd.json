@@ -1,0 +1,5917 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 3500,
+    "height": 2500,
+    "scrollTop": -1209.7184,
+    "scrollLeft": -1037.2976,
+    "zoomLevel": 0.67,
+    "show": 288,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": 60,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "table-patient-id",
+      "table-doctor-id",
+      "table-date-id",
+      "table-hospital-id",
+      "table-dept-id",
+      "table-wardbed-id",
+      "table-diag-id",
+      "table-treat-id",
+      "table-treatmeds-id",
+      "table-med-id",
+      "table-amb-id",
+      "table-f-visit",
+      "table-f-admission",
+      "table-f-emergency",
+      "74hFgjrtLanlqK0k41lEY",
+      "uxlElo1fP7k96x9_P0img"
+    ],
+    "relationshipIds": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r12",
+      "r13",
+      "r14",
+      "r16",
+      "r17",
+      "r18",
+      "r19",
+      "r20",
+      "r21",
+      "r22",
+      "r23",
+      "jXZeDL_S77oxt5z8xV60Q",
+      "EzCvuF0FrOTvbmryk2w3W",
+      "YNnXPdAJjrvLMBOBgVkoE",
+      "1wQdoIW8QUF3qY6LaXxnK",
+      "EjkRaUgWMKyz07qLjl6lo",
+      "pukwSlnxWsV1HV0xexs_h",
+      "kVHTMEN4Wfro0cnehWbs1",
+      "39BYJPjTCThtZiCFXvw5n",
+      "r15",
+      "GW7ZjUswMwEzYawmtdSeN",
+      "L-Dk4XzGfz0tZre1d62Z8"
+    ],
+    "indexIds": [
+      "NdPBXeRn0sP6fuZrvJSkV"
+    ],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "table-patient-id": {
+        "id": "table-patient-id",
+        "name": "DIM_PATIENT",
+        "comment": "Patient Dimension (SCD2)",
+        "columnIds": [
+          "col-pat-sk",
+          "col-pat-id",
+          "NkUjxfrnFoc0l2YcC3JZV",
+          "col-pat-ins",
+          "col-pat-fn",
+          "col-pat-ln",
+          "col-pat-mn",
+          "col-pat-gen",
+          "col-pat-age",
+          "col-pat-ag",
+          "col-pat-bt",
+          "col-pat-red",
+          "col-pat-rxd",
+          "col-pat-ic"
+        ],
+        "seqColumnIds": [
+          "col-pat-sk",
+          "col-pat-id",
+          "NkUjxfrnFoc0l2YcC3JZV",
+          "col-pat-ins",
+          "col-pat-fn",
+          "col-pat-ln",
+          "col-pat-mn",
+          "col-pat-gen",
+          "col-pat-city",
+          "col-pat-age",
+          "col-pat-ag",
+          "col-pat-bt",
+          "col-pat-hif",
+          "col-pat-icn",
+          "col-pat-red",
+          "col-pat-rxd",
+          "col-pat-ic"
+        ],
+        "ui": {
+          "x": 1853.588508974896,
+          "y": 910.7280647413781,
+          "zIndex": 245,
+          "widthName": 73,
+          "widthComment": 138,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995305
+        }
+      },
+      "table-doctor-id": {
+        "id": "table-doctor-id",
+        "name": "DIM_DOCTOR",
+        "comment": "Doctor Dimension (SCD2)",
+        "columnIds": [
+          "col-doc-sk",
+          "VKuccBRJRTOUlo-M2saW1",
+          "col-doc-id",
+          "_brHlx1-nLPmkJFMdW8R6",
+          "col-doc-fn",
+          "col-doc-ln",
+          "col-doc-gen",
+          "col-doc-spec",
+          "col-doc-stat"
+        ],
+        "seqColumnIds": [
+          "col-doc-sk",
+          "VKuccBRJRTOUlo-M2saW1",
+          "col-doc-id",
+          "_brHlx1-nLPmkJFMdW8R6",
+          "fwfeV6hG6vXDS6jg7Q1Jc",
+          "col-doc-fn",
+          "col-doc-ln",
+          "col-doc-gen",
+          "col-doc-spec",
+          "col-doc-stat",
+          "col-doc-red",
+          "col-doc-rxd",
+          "col-doc-ic"
+        ],
+        "ui": {
+          "x": 1148.985212430205,
+          "y": 1011.7964705430923,
+          "zIndex": 258,
+          "widthName": 76,
+          "widthComment": 137,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781534346566,
+          "createAt": 1780756995305
+        }
+      },
+      "table-date-id": {
+        "id": "table-date-id",
+        "name": "DIM_DATE",
+        "comment": "Date Dimension",
+        "columnIds": [
+          "ZcsJDcMkh-YG0ND9WqMt2",
+          "col-date-fd",
+          "col-date-yr",
+          "col-date-qt",
+          "col-date-mo",
+          "col-date-dy",
+          "col-date-sk"
+        ],
+        "seqColumnIds": [
+          "FeZ19iZvNoELdkgbFhdQv",
+          "ZcsJDcMkh-YG0ND9WqMt2",
+          "col-date-fd",
+          "col-date-yr",
+          "col-date-qt",
+          "col-date-mo",
+          "col-date-dy",
+          "col-date-sk",
+          "NjliOU__ldUeccJIXX8VL",
+          "8ZPBWre7tKx2eAM3FYhxE",
+          "WGlcvMStbEfFPP72Zwdzo",
+          "WgvlJHwi2bx-PnA97GvYd",
+          "dG_wgyhNM0MHQ8CHYBC_H"
+        ],
+        "ui": {
+          "x": 1773.1214479211944,
+          "y": 1372.2521003943968,
+          "zIndex": 249,
+          "widthName": 60,
+          "widthComment": 87,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995306
+        }
+      },
+      "table-hospital-id": {
+        "id": "table-hospital-id",
+        "name": "DIM_HOSPITAL",
+        "comment": "Hospital Dimension",
+        "columnIds": [
+          "col-hosp-sk",
+          "col-hosp-id",
+          "col-hosp-loc",
+          "col-hosp-nm",
+          "col-hosp-tbc",
+          "col-hosp-ibc",
+          "col-hosp-ebc"
+        ],
+        "seqColumnIds": [
+          "col-hosp-sk",
+          "col-hosp-id",
+          "col-hosp-loc",
+          "col-hosp-nm",
+          "col-hosp-tp",
+          "col-hosp-tbc",
+          "col-hosp-ibc",
+          "col-hosp-ebc",
+          "col-hosp-heu",
+          "col-hosp-hi"
+        ],
+        "ui": {
+          "x": 2025.6475190541641,
+          "y": 534.5568060852651,
+          "zIndex": 239,
+          "widthName": 82,
+          "widthComment": 106,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "table-dept-id": {
+        "id": "table-dept-id",
+        "name": "DIM_Department",
+        "comment": "Department Dimension",
+        "columnIds": [
+          "col-dept-sk",
+          "col-dept-hsk",
+          "KDsfuT9JNmasyLGFbD5cs",
+          "col-dept-id",
+          "col-dept-nm",
+          "col-dept-tp"
+        ],
+        "seqColumnIds": [
+          "col-dept-sk",
+          "col-dept-hsk",
+          "KDsfuT9JNmasyLGFbD5cs",
+          "col-dept-id",
+          "col-dept-nm",
+          "col-dept-tp"
+        ],
+        "ui": {
+          "x": 1706.2451289443266,
+          "y": 337.7853344277309,
+          "zIndex": 259,
+          "widthName": 93,
+          "widthComment": 125,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781534363753,
+          "createAt": 1780756995307
+        }
+      },
+      "table-wardbed-id": {
+        "id": "table-wardbed-id",
+        "name": "DIM_WARD",
+        "comment": "Ward Dimension",
+        "columnIds": [
+          "col-wb-sk",
+          "col-wb-dsk",
+          "col-wb-wid",
+          "col-wb-bid",
+          "col-wb-wnm",
+          "col-wb-wtc",
+          "col-wb-icu",
+          "col-wb-er",
+          "col-wb-vent"
+        ],
+        "seqColumnIds": [
+          "col-wb-sk",
+          "col-wb-dsk",
+          "col-wb-wid",
+          "col-wb-bid",
+          "col-wb-wnm",
+          "col-wb-wtc",
+          "col-wb-icu",
+          "col-wb-er",
+          "col-wb-mat",
+          "col-wb-no",
+          "col-wb-tp",
+          "col-wb-vent",
+          "col-wb-mon",
+          "b9L1QtRapxcO3STxmVOb3",
+          "qY53mAsVxol_P01pmmMf3",
+          "J6nMDQPVTZWkn1DMkKX3Z"
+        ],
+        "ui": {
+          "x": 1289.6700248017055,
+          "y": 283.5373094956555,
+          "zIndex": 263,
+          "widthName": 63,
+          "widthComment": 90,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781534411871,
+          "createAt": 1780756995307
+        }
+      },
+      "table-diag-id": {
+        "id": "table-diag-id",
+        "name": "DIM_DIAGNOSIS",
+        "comment": "Diagnosis Dimension",
+        "columnIds": [
+          "col-diag-sk",
+          "1qivLGjEDhCHYiL8UzCGD",
+          "col-diag-cd",
+          "col-diag-dsc",
+          "col-diag-tc"
+        ],
+        "seqColumnIds": [
+          "col-diag-sk",
+          "1qivLGjEDhCHYiL8UzCGD",
+          "col-diag-cd",
+          "col-diag-icd",
+          "col-diag-dsc",
+          "col-diag-tc",
+          "col-diag-cat",
+          "col-diag-chr",
+          "col-diag-inf",
+          "col-diag-sev",
+          "0tcSS_WOzYoDfkr2tz6px"
+        ],
+        "ui": {
+          "x": 1278.9736756015652,
+          "y": 1814.9530426284064,
+          "zIndex": 248,
+          "widthName": 91,
+          "widthComment": 113,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "table-treat-id": {
+        "id": "table-treat-id",
+        "name": "DIM_TREATMENT",
+        "comment": "Treatment Dimension",
+        "columnIds": [
+          "col-tr-sk",
+          "kUbPpSVocK-sMm1Lc3fnf",
+          "Gyna7TiLsmVZs8_w5VR-p",
+          "Ce13FXAECGd7kSzYDOJa6",
+          "CE-VydsXIXeN180BqlVaT",
+          "col-tr-ttc",
+          "col-tr-dsc"
+        ],
+        "seqColumnIds": [
+          "col-tr-sk",
+          "kUbPpSVocK-sMm1Lc3fnf",
+          "Gyna7TiLsmVZs8_w5VR-p",
+          "Ce13FXAECGd7kSzYDOJa6",
+          "CE-VydsXIXeN180BqlVaT",
+          "col-tr-ttc",
+          "col-tr-dsc",
+          "col-tr-cat",
+          "col-tr-rtc",
+          "col-tr-fqc",
+          "col-tr-req",
+          "col-tr-add"
+        ],
+        "ui": {
+          "x": 1638.540778439925,
+          "y": 1723.4098387814454,
+          "zIndex": 268,
+          "widthName": 94,
+          "widthComment": 115,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781534459579,
+          "createAt": 1780756995307
+        }
+      },
+      "table-treatmeds-id": {
+        "id": "table-treatmeds-id",
+        "name": "Fact_Treatment_Meds",
+        "comment": "Bridge Table",
+        "columnIds": [
+          "col-tm-sk",
+          "col-tm-tsk",
+          "col-tm-msk",
+          "VbVz8Tc5kCSwjnzGgyA8q",
+          "MEmuPfKbYfiPrm3qO9KZn",
+          "col-tm-qty",
+          "col-tm-dsg",
+          "col-tm-dsu",
+          "FhWIJZaDe_LCLehkdsq-q",
+          "o0c7jlhmCFCgUVhLiiaCG"
+        ],
+        "seqColumnIds": [
+          "col-tm-sk",
+          "col-tm-tsk",
+          "col-tm-msk",
+          "VbVz8Tc5kCSwjnzGgyA8q",
+          "MEmuPfKbYfiPrm3qO9KZn",
+          "col-tm-qty",
+          "col-tm-dsg",
+          "col-tm-dsu",
+          "FhWIJZaDe_LCLehkdsq-q",
+          "o0c7jlhmCFCgUVhLiiaCG",
+          "xcINGhw5It6FEa8IeovqU",
+          "uumLVBY0PJ9dwSyX2_onx",
+          "mp4sjmcuSNnde1MN0RvOU",
+          "Po510EuoSwMF9wMP9ND04",
+          "KZksQmerqx7dUqO-2Sk11",
+          "xFDuJw73MZVGkucOT4EvU",
+          "bEK3FDMa7X8xSuBKnC1VH",
+          "Tx-dXQ4ZTc4tYlVzRECJr"
+        ],
+        "ui": {
+          "x": 2006.9466,
+          "y": 1660.7458,
+          "zIndex": 230,
+          "widthName": 116,
+          "widthComment": 67,
+          "color": "#2196F3"
+        },
+        "meta": {
+          "updateAt": 1781534232122,
+          "createAt": 1780756995307
+        }
+      },
+      "table-med-id": {
+        "id": "table-med-id",
+        "name": "DIM_MEDICINE",
+        "comment": "Medicine Dimension",
+        "columnIds": [
+          "col-med-sk",
+          "col-med-id",
+          "wUtfzkQNLlmhLw4vc01Ma",
+          "col-med-eda",
+          "col-med-nm",
+          "col-med-tc",
+          "col-med-fc",
+          "col-med-uc"
+        ],
+        "seqColumnIds": [
+          "col-med-sk",
+          "col-med-id",
+          "wUtfzkQNLlmhLw4vc01Ma",
+          "col-med-eda",
+          "col-med-nm",
+          "col-med-tc",
+          "col-med-fc",
+          "col-med-uc",
+          "lEhoIfsSfY9i6mNScBR5r"
+        ],
+        "ui": {
+          "x": 1888.7670023114563,
+          "y": 2031.6856925113525,
+          "zIndex": 247,
+          "widthName": 83,
+          "widthComment": 110,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "table-amb-id": {
+        "id": "table-amb-id",
+        "name": "DIM_AMBULANCE",
+        "comment": "Ambulance Dimension",
+        "columnIds": [
+          "col-amb-sk",
+          "col-amb-id",
+          "nfQ8HL0dk-Y7ZfeuvmVDi",
+          "KO26OGnrvRqFD2vYPROqK"
+        ],
+        "seqColumnIds": [
+          "col-amb-sk",
+          "col-amb-id",
+          "nfQ8HL0dk-Y7ZfeuvmVDi",
+          "KO26OGnrvRqFD2vYPROqK"
+        ],
+        "ui": {
+          "x": 2310.214773339874,
+          "y": 830.999206813685,
+          "zIndex": 250,
+          "widthName": 99,
+          "widthComment": 121,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "table-f-visit": {
+        "id": "table-f-visit",
+        "name": "FACT_VISIT",
+        "comment": "Fact Visit Table",
+        "columnIds": [
+          "col-fv-vsk",
+          "col-fv-dsk",
+          "omUcTsCYxglg0h3sH9doY",
+          "col-fv-psk",
+          "col-fv-docsk",
+          "col-fv-hsk",
+          "col-fv-diak",
+          "col-fv-trsk",
+          "col-fv-rn",
+          "col-fv-vtc",
+          "col-fv-vsc",
+          "pV9XCDZP658dzU7fBjRKF"
+        ],
+        "seqColumnIds": [
+          "col-fv-vsk",
+          "col-fv-dsk",
+          "omUcTsCYxglg0h3sH9doY",
+          "col-fv-psk",
+          "col-fv-docsk",
+          "col-fv-hsk",
+          "col-fv-diak",
+          "col-fv-trsk",
+          "col-fv-rn",
+          "col-fv-vtc",
+          "col-fv-vsc",
+          "pV9XCDZP658dzU7fBjRKF"
+        ],
+        "ui": {
+          "x": 1347.6099984761904,
+          "y": 1398.1245181184433,
+          "zIndex": 227,
+          "widthName": 60,
+          "widthComment": 79,
+          "color": "#2196F3"
+        },
+        "meta": {
+          "updateAt": 1781534151347,
+          "createAt": 1780756995307
+        }
+      },
+      "table-f-admission": {
+        "id": "table-f-admission",
+        "name": "FACT_ADMISSION",
+        "comment": "Fact Admission Table",
+        "columnIds": [
+          "col-fa-ask",
+          "col-fa-adsk",
+          "col-fa-ddsk",
+          "col-fa-psk",
+          "col-fa-docsk",
+          "col-fa-hsk",
+          "col-fa-dsk",
+          "col-fa-wbsk",
+          "r-rAn1LR5ypMrGO5bFHKd",
+          "mITbiHen63b4fMADHCL7E",
+          "col-fa-aid",
+          "col-fa-at",
+          "col-fa-ld",
+          "col-fa-dc"
+        ],
+        "seqColumnIds": [
+          "col-fa-ask",
+          "col-fa-adsk",
+          "col-fa-ddsk",
+          "col-fa-psk",
+          "col-fa-docsk",
+          "col-fa-hsk",
+          "col-fa-dsk",
+          "col-fa-wbsk",
+          "r-rAn1LR5ypMrGO5bFHKd",
+          "mITbiHen63b4fMADHCL7E",
+          "col-fa-aid",
+          "col-fa-at",
+          "col-fa-ld",
+          "col-fa-dc",
+          "col-fa-icu",
+          "col-fa-rf",
+          "QW-aqMeMw5VtYZQxrcoP7"
+        ],
+        "ui": {
+          "x": 1444.7217115768533,
+          "y": 661.1796442884593,
+          "zIndex": 256,
+          "widthName": 97,
+          "widthComment": 112,
+          "color": "#2196F3"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "table-f-emergency": {
+        "id": "table-f-emergency",
+        "name": "FACT_EMERGENCY",
+        "comment": "Fact Emergency Table",
+        "columnIds": [
+          "col-fe-esk",
+          "col-fe-di",
+          "col-fe-psk",
+          "col-fe-amsk",
+          "col-fe-hsk",
+          "col-fe-cdsk",
+          "col-fe-sadsk",
+          "col-fe-hadsk",
+          "ZHUJi8FNO8zNi3IWEa5XI",
+          "ogrhS_lxHAjPpOlTcCbEC",
+          "bD_EPTAKxcE0vLLyx8C1S",
+          "col-fe-rtm",
+          "col-fe-ttm",
+          "col-fe-ttmin",
+          "col-fe-tl",
+          "col-fe-et",
+          "col-fe-dsc"
+        ],
+        "seqColumnIds": [
+          "col-fe-esk",
+          "col-fe-di",
+          "col-fe-psk",
+          "col-fe-amsk",
+          "col-fe-hsk",
+          "col-fe-cdsk",
+          "col-fe-sadsk",
+          "col-fe-hadsk",
+          "ZHUJi8FNO8zNi3IWEa5XI",
+          "ogrhS_lxHAjPpOlTcCbEC",
+          "bD_EPTAKxcE0vLLyx8C1S",
+          "col-fe-rtm",
+          "col-fe-ttm",
+          "col-fe-ttmin",
+          "col-fe-tl",
+          "col-fe-et",
+          "col-fe-dsc",
+          "IIKwf7px-xY2TX-UiEPxW"
+        ],
+        "ui": {
+          "x": 2251.218659237763,
+          "y": 1173.7939640011734,
+          "zIndex": 243,
+          "widthName": 101,
+          "widthComment": 115,
+          "color": "#2196F3"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1780756995307
+        }
+      },
+      "74hFgjrtLanlqK0k41lEY": {
+        "id": "74hFgjrtLanlqK0k41lEY",
+        "name": "Dim_Bed",
+        "comment": "",
+        "columnIds": [
+          "eLJouKDhbR4G1GOMHEjwa",
+          "5uDmzFFZsWHp037Y72KLJ",
+          "XO5LZFijG-DUHvjjmUsV6",
+          "Htm-WJB9p1BhWfkdzUDhI",
+          "k7ggpaSqexPuCrkYn-h4N",
+          "8Lj7qC9zxO_Wezi1s7Ay3",
+          "iW4nih7awP7vcj_AnXnAD",
+          "fwKC_S6eS2ibnPHb6ZqMr",
+          "yIs1JBMfN3cqD_HpdH9HG"
+        ],
+        "seqColumnIds": [
+          "eLJouKDhbR4G1GOMHEjwa",
+          "5uDmzFFZsWHp037Y72KLJ",
+          "XO5LZFijG-DUHvjjmUsV6",
+          "Htm-WJB9p1BhWfkdzUDhI",
+          "ODtSch_1AvE1XnGqEkxZH",
+          "k7ggpaSqexPuCrkYn-h4N",
+          "8Lj7qC9zxO_Wezi1s7Ay3",
+          "iW4nih7awP7vcj_AnXnAD",
+          "fwKC_S6eS2ibnPHb6ZqMr",
+          "yIs1JBMfN3cqD_HpdH9HG",
+          "t2E73blgh9uYodd6oJ1sy",
+          "bCeUR8oxsE7zbZRLYP32J",
+          "0FNVko3Avj-RSHvlvkQcy",
+          "WKxylH8MEeSdVVItkTlCN",
+          "-PAL_7hf78f_cDVORMGm7"
+        ],
+        "ui": {
+          "x": 1037.3089445494284,
+          "y": 615.1324590930411,
+          "zIndex": 266,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781534433743,
+          "createAt": 1781216641524
+        }
+      },
+      "uxlElo1fP7k96x9_P0img": {
+        "id": "uxlElo1fP7k96x9_P0img",
+        "name": "Dim_Time",
+        "comment": "",
+        "columnIds": [
+          "zjTR6rV6f51oEZOIyRqmR"
+        ],
+        "seqColumnIds": [
+          "zjTR6rV6f51oEZOIyRqmR",
+          "mBpGtAUhW2IpDjcTdnjHW"
+        ],
+        "ui": {
+          "x": 1578.774965938356,
+          "y": 1139.1844758232573,
+          "zIndex": 241,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": "#FF9800"
+        },
+        "meta": {
+          "updateAt": 1781382576275,
+          "createAt": 1781217779628
+        }
+      },
+      "RRwWd_hvkrOu9EbH-ZooC": {
+        "id": "RRwWd_hvkrOu9EbH-ZooC",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 489.7472,
+          "y": 552.6084,
+          "zIndex": 251,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1781382475691,
+          "createAt": 1781381823077
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "col-pat-sk": {
+        "id": "col-pat-sk",
+        "tableId": "table-patient-id",
+        "name": "patient_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-id": {
+        "id": "col-pat-id",
+        "tableId": "table-patient-id",
+        "name": "pat_id",
+        "comment": "Natural key",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 62,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-ins": {
+        "id": "col-pat-ins",
+        "tableId": "table-patient-id",
+        "name": "national_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216058555,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-fn": {
+        "id": "col-pat-fn",
+        "tableId": "table-patient-id",
+        "name": "first_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-ln": {
+        "id": "col-pat-ln",
+        "tableId": "table-patient-id",
+        "name": "last_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-mn": {
+        "id": "col-pat-mn",
+        "tableId": "table-patient-id",
+        "name": "middle_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 73,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-gen": {
+        "id": "col-pat-gen",
+        "tableId": "table-patient-id",
+        "name": "gender_cd",
+        "comment": "",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-city": {
+        "id": "col-pat-city",
+        "tableId": "table-patient-id",
+        "name": "city_sk",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-age": {
+        "id": "col-pat-age",
+        "tableId": "table-patient-id",
+        "name": "age",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-ag": {
+        "id": "col-pat-ag",
+        "tableId": "table-patient-id",
+        "name": "age_group",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-bt": {
+        "id": "col-pat-bt",
+        "tableId": "table-patient-id",
+        "name": "blood_type",
+        "comment": "",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-hif": {
+        "id": "col-pat-hif",
+        "tableId": "table-patient-id",
+        "name": "has_insurance_flag",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 100,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-icn": {
+        "id": "col-pat-icn",
+        "tableId": "table-patient-id",
+        "name": "Insurance_company_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-red": {
+        "id": "col-pat-red",
+        "tableId": "table-patient-id",
+        "name": "row_eff_dt",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-rxd": {
+        "id": "col-pat-rxd",
+        "tableId": "table-patient-id",
+        "name": "row_exp_dt",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-pat-ic": {
+        "id": "col-pat-ic",
+        "tableId": "table-patient-id",
+        "name": "is_current",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995305,
+          "createAt": 1780756995305
+        }
+      },
+      "col-doc-sk": {
+        "id": "col-doc-sk",
+        "tableId": "table-doctor-id",
+        "name": "doctor_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-id": {
+        "id": "col-doc-id",
+        "tableId": "table-doctor-id",
+        "name": "doc_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-fn": {
+        "id": "col-doc-fn",
+        "tableId": "table-doctor-id",
+        "name": "first_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-ln": {
+        "id": "col-doc-ln",
+        "tableId": "table-doctor-id",
+        "name": "last_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-gen": {
+        "id": "col-doc-gen",
+        "tableId": "table-doctor-id",
+        "name": "gender_cd",
+        "comment": "",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-spec": {
+        "id": "col-doc-spec",
+        "tableId": "table-doctor-id",
+        "name": "specialty_cd",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 65,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-stat": {
+        "id": "col-doc-stat",
+        "tableId": "table-doctor-id",
+        "name": "status_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-red": {
+        "id": "col-doc-red",
+        "tableId": "table-doctor-id",
+        "name": "row_eff_dt",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-rxd": {
+        "id": "col-doc-rxd",
+        "tableId": "table-doctor-id",
+        "name": "row_exp_dt",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-doc-ic": {
+        "id": "col-doc-ic",
+        "tableId": "table-doctor-id",
+        "name": "is_current",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-sk": {
+        "id": "col-date-sk",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382406245,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-fd": {
+        "id": "col-date-fd",
+        "tableId": "table-date-id",
+        "name": "full_date",
+        "comment": "",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-yr": {
+        "id": "col-date-yr",
+        "tableId": "table-date-id",
+        "name": "year",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-qt": {
+        "id": "col-date-qt",
+        "tableId": "table-date-id",
+        "name": "quarter",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-mo": {
+        "id": "col-date-mo",
+        "tableId": "table-date-id",
+        "name": "month",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-date-dy": {
+        "id": "col-date-dy",
+        "tableId": "table-date-id",
+        "name": "day",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995306,
+          "createAt": 1780756995306
+        }
+      },
+      "col-hosp-sk": {
+        "id": "col-hosp-sk",
+        "tableId": "table-hospital-id",
+        "name": "hospital_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-id": {
+        "id": "col-hosp-id",
+        "tableId": "table-hospital-id",
+        "name": "hospital_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-loc": {
+        "id": "col-hosp-loc",
+        "tableId": "table-hospital-id",
+        "name": "Hospital_location",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 93,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-nm": {
+        "id": "col-hosp-nm",
+        "tableId": "table-hospital-id",
+        "name": "hospital_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-tp": {
+        "id": "col-hosp-tp",
+        "tableId": "table-hospital-id",
+        "name": "hospital_type",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-tbc": {
+        "id": "col-hosp-tbc",
+        "tableId": "table-hospital-id",
+        "name": "total_beds_capacity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 105,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-ibc": {
+        "id": "col-hosp-ibc",
+        "tableId": "table-hospital-id",
+        "name": "icu_beds_capacity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 96,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-ebc": {
+        "id": "col-hosp-ebc",
+        "tableId": "table-hospital-id",
+        "name": "er_beds_capacity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 91,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-heu": {
+        "id": "col-hosp-heu",
+        "tableId": "table-hospital-id",
+        "name": "has_emergency_unit",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 109,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-hosp-hi": {
+        "id": "col-hosp-hi",
+        "tableId": "table-hospital-id",
+        "name": "has_icu",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-dept-sk": {
+        "id": "col-dept-sk",
+        "tableId": "table-dept-id",
+        "name": "department_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 80,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-dept-hsk": {
+        "id": "col-dept-hsk",
+        "tableId": "table-dept-id",
+        "name": "hospital_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-dept-id": {
+        "id": "col-dept-id",
+        "tableId": "table-dept-id",
+        "name": "dep_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534365342,
+          "createAt": 1780756995307
+        }
+      },
+      "col-dept-nm": {
+        "id": "col-dept-nm",
+        "tableId": "table-dept-id",
+        "name": "dep_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-dept-tp": {
+        "id": "col-dept-tp",
+        "tableId": "table-dept-id",
+        "name": "dep_type",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-sk": {
+        "id": "col-wb-sk",
+        "tableId": "table-wardbed-id",
+        "name": "ward_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216426217,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-bid": {
+        "id": "col-wb-bid",
+        "tableId": "table-wardbed-id",
+        "name": "comp_ward_hos_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 102,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216435048,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-wid": {
+        "id": "col-wb-wid",
+        "tableId": "table-wardbed-id",
+        "name": "ward_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534664376,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-wnm": {
+        "id": "col-wb-wnm",
+        "tableId": "table-wardbed-id",
+        "name": "ward_name",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-wtc": {
+        "id": "col-wb-wtc",
+        "tableId": "table-wardbed-id",
+        "name": "ward_type_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 74,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-icu": {
+        "id": "col-wb-icu",
+        "tableId": "table-wardbed-id",
+        "name": "is_icu",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-er": {
+        "id": "col-wb-er",
+        "tableId": "table-wardbed-id",
+        "name": "is_emergency",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 74,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-mat": {
+        "id": "col-wb-mat",
+        "tableId": "table-wardbed-id",
+        "name": "is_maternity",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 66,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-no": {
+        "id": "col-wb-no",
+        "tableId": "table-wardbed-id",
+        "name": "bed_no",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-tp": {
+        "id": "col-wb-tp",
+        "tableId": "table-wardbed-id",
+        "name": "bed_type",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-vent": {
+        "id": "col-wb-vent",
+        "tableId": "table-wardbed-id",
+        "name": "total_beds",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216496528,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-mon": {
+        "id": "col-wb-mon",
+        "tableId": "table-wardbed-id",
+        "name": "hospital_id",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216502981,
+          "createAt": 1780756995307
+        }
+      },
+      "col-wb-dsk": {
+        "id": "col-wb-dsk",
+        "tableId": "table-wardbed-id",
+        "name": "department_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 83,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534406567,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-sk": {
+        "id": "col-diag-sk",
+        "tableId": "table-diag-id",
+        "name": "diagnosis_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-cd": {
+        "id": "col-diag-cd",
+        "tableId": "table-diag-id",
+        "name": "dig_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-icd": {
+        "id": "col-diag-icd",
+        "tableId": "table-diag-id",
+        "name": "icd10_code",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 76,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-dsc": {
+        "id": "col-diag-dsc",
+        "tableId": "table-diag-id",
+        "name": "diagnosis_desc",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 81,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-tc": {
+        "id": "col-diag-tc",
+        "tableId": "table-diag-id",
+        "name": "diagnosis_type_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 98,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-cat": {
+        "id": "col-diag-cat",
+        "tableId": "table-diag-id",
+        "name": "disease_category",
+        "comment": "",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 95,
+          "widthComment": 60,
+          "widthDataType": 83,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-chr": {
+        "id": "col-diag-chr",
+        "tableId": "table-diag-id",
+        "name": "is_chronic",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-inf": {
+        "id": "col-diag-inf",
+        "tableId": "table-diag-id",
+        "name": "is_infectious",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-diag-sev": {
+        "id": "col-diag-sev",
+        "tableId": "table-diag-id",
+        "name": "severity_band",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 76,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-sk": {
+        "id": "col-tr-sk",
+        "tableId": "table-treat-id",
+        "name": "treatment_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-ttc": {
+        "id": "col-tr-ttc",
+        "tableId": "table-treat-id",
+        "name": "ttype_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-dsc": {
+        "id": "col-tr-dsc",
+        "tableId": "table-treat-id",
+        "name": "treatment_desc",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 83,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-cat": {
+        "id": "col-tr-cat",
+        "tableId": "table-treat-id",
+        "name": "treatment_category",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 111,
+          "widthComment": 60,
+          "widthDataType": 83,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-rtc": {
+        "id": "col-tr-rtc",
+        "tableId": "table-treat-id",
+        "name": "route_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 76,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-fqc": {
+        "id": "col-tr-fqc",
+        "tableId": "table-treat-id",
+        "name": "frequency_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 76,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-req": {
+        "id": "col-tr-req",
+        "tableId": "table-treat-id",
+        "name": "requires_specialist",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 102,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tr-add": {
+        "id": "col-tr-add",
+        "tableId": "table-treat-id",
+        "name": "avg_duration_days",
+        "comment": "",
+        "dataType": "DECIMAL(5,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 76,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-sk": {
+        "id": "col-tm-sk",
+        "tableId": "table-treatmeds-id",
+        "name": "Treatment_Meds_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 108,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-tsk": {
+        "id": "col-tm-tsk",
+        "tableId": "table-treatmeds-id",
+        "name": "treatment_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-msk": {
+        "id": "col-tm-msk",
+        "tableId": "table-treatmeds-id",
+        "name": "medicine_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 66,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-qty": {
+        "id": "col-tm-qty",
+        "tableId": "table-treatmeds-id",
+        "name": "Quantity",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-dsg": {
+        "id": "col-tm-dsg",
+        "tableId": "table-treatmeds-id",
+        "name": "dosage",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-tm-dsu": {
+        "id": "col-tm-dsu",
+        "tableId": "table-treatmeds-id",
+        "name": "dosage_unit",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 66,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-sk": {
+        "id": "col-med-sk",
+        "tableId": "table-med-id",
+        "name": "medicine_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 66,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-id": {
+        "id": "col-med-id",
+        "tableId": "table-med-id",
+        "name": "med_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534649562,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-eda": {
+        "id": "col-med-eda",
+        "tableId": "table-med-id",
+        "name": "eda_cd",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-nm": {
+        "id": "col-med-nm",
+        "tableId": "table-med-id",
+        "name": "med_name",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-tc": {
+        "id": "col-med-tc",
+        "tableId": "table-med-id",
+        "name": "type_cd",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-fc": {
+        "id": "col-med-fc",
+        "tableId": "table-med-id",
+        "name": "form_cd",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-med-uc": {
+        "id": "col-med-uc",
+        "tableId": "table-med-id",
+        "name": "unit_cost",
+        "comment": "",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-amb-sk": {
+        "id": "col-amb-sk",
+        "tableId": "table-amb-id",
+        "name": "ambulance_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 76,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-amb-id": {
+        "id": "col-amb-id",
+        "tableId": "table-amb-id",
+        "name": "amb_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-vsk": {
+        "id": "col-fv-vsk",
+        "tableId": "table-f-visit",
+        "name": "visit_sk",
+        "comment": "",
+        "dataType": "BIGINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-dsk": {
+        "id": "col-fv-dsk",
+        "tableId": "table-f-visit",
+        "name": "checkin_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 86,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534114073,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-psk": {
+        "id": "col-fv-psk",
+        "tableId": "table-f-visit",
+        "name": "patient_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-docsk": {
+        "id": "col-fv-docsk",
+        "tableId": "table-f-visit",
+        "name": "doctor_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-hsk": {
+        "id": "col-fv-hsk",
+        "tableId": "table-f-visit",
+        "name": "hospital_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-diak": {
+        "id": "col-fv-diak",
+        "tableId": "table-f-visit",
+        "name": "Diagnosis_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-trsk": {
+        "id": "col-fv-trsk",
+        "tableId": "table-f-visit",
+        "name": "Treatment_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 74,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-rn": {
+        "id": "col-fv-rn",
+        "tableId": "table-f-visit",
+        "name": "visit_ref_no",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 61,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217703564,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-vtc": {
+        "id": "col-fv-vtc",
+        "tableId": "table-f-visit",
+        "name": "visit_type_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fv-vsc": {
+        "id": "col-fv-vsc",
+        "tableId": "table-f-visit",
+        "name": "visit_status_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-ask": {
+        "id": "col-fa-ask",
+        "tableId": "table-f-admission",
+        "name": "admission_sk",
+        "comment": "",
+        "dataType": "BIGINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 71,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-adsk": {
+        "id": "col-fa-adsk",
+        "tableId": "table-f-admission",
+        "name": "admit_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-ddsk": {
+        "id": "col-fa-ddsk",
+        "tableId": "table-f-admission",
+        "name": "discharge_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 98,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-psk": {
+        "id": "col-fa-psk",
+        "tableId": "table-f-admission",
+        "name": "patient_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-docsk": {
+        "id": "col-fa-docsk",
+        "tableId": "table-f-admission",
+        "name": "doctor_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-hsk": {
+        "id": "col-fa-hsk",
+        "tableId": "table-f-admission",
+        "name": "hospital_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-dsk": {
+        "id": "col-fa-dsk",
+        "tableId": "table-f-admission",
+        "name": "department_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 80,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-wbsk": {
+        "id": "col-fa-wbsk",
+        "tableId": "table-f-admission",
+        "name": "ward_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217746476,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-aid": {
+        "id": "col-fa-aid",
+        "tableId": "table-f-admission",
+        "name": "adms_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-at": {
+        "id": "col-fa-at",
+        "tableId": "table-f-admission",
+        "name": "admission_type",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 84,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-ld": {
+        "id": "col-fa-ld",
+        "tableId": "table-f-admission",
+        "name": "los_days",
+        "comment": "",
+        "dataType": "SMALLINT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-dc": {
+        "id": "col-fa-dc",
+        "tableId": "table-f-admission",
+        "name": "discharge_condition",
+        "comment": "",
+        "dataType": "VARCHAR(255)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 108,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-icu": {
+        "id": "col-fa-icu",
+        "tableId": "table-f-admission",
+        "name": "is_icu_stay",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fa-rf": {
+        "id": "col-fa-rf",
+        "tableId": "table-f-admission",
+        "name": "readmission_flag",
+        "comment": "",
+        "dataType": "BOOLEAN",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 94,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-esk": {
+        "id": "col-fe-esk",
+        "tableId": "table-f-emergency",
+        "name": "emergency_sk",
+        "comment": "",
+        "dataType": "BIGINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 1,
+          "widthName": 77,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-di": {
+        "id": "col-fe-di",
+        "tableId": "table-f-emergency",
+        "name": "disp_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-psk": {
+        "id": "col-fe-psk",
+        "tableId": "table-f-emergency",
+        "name": "patient_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-amsk": {
+        "id": "col-fe-amsk",
+        "tableId": "table-f-emergency",
+        "name": "ambulance_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 76,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-hsk": {
+        "id": "col-fe-hsk",
+        "tableId": "table-f-emergency",
+        "name": "hospital_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-cdsk": {
+        "id": "col-fe-cdsk",
+        "tableId": "table-f-emergency",
+        "name": "call_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 64,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-sadsk": {
+        "id": "col-fe-sadsk",
+        "tableId": "table-f-emergency",
+        "name": "scene_arrive_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 111,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-hadsk": {
+        "id": "col-fe-hadsk",
+        "tableId": "table-f-emergency",
+        "name": "hospital_arrive_date_sk",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 2,
+          "widthName": 123,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-rtm": {
+        "id": "col-fe-rtm",
+        "tableId": "table-f-emergency",
+        "name": "response_time_min",
+        "comment": "",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 103,
+          "widthComment": 60,
+          "widthDataType": 74,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-ttm": {
+        "id": "col-fe-ttm",
+        "tableId": "table-f-emergency",
+        "name": "transport_time_min",
+        "comment": "",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 74,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-ttmin": {
+        "id": "col-fe-ttmin",
+        "tableId": "table-f-emergency",
+        "name": "total_time_min",
+        "comment": "",
+        "dataType": "DECIMAL(8,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 80,
+          "widthComment": 60,
+          "widthDataType": 74,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-tl": {
+        "id": "col-fe-tl",
+        "tableId": "table-f-emergency",
+        "name": "triage_level",
+        "comment": "",
+        "dataType": "TINYINT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 62,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-et": {
+        "id": "col-fe-et",
+        "tableId": "table-f-emergency",
+        "name": "emergency_type",
+        "comment": "",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 89,
+          "widthComment": 60,
+          "widthDataType": 81,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "col-fe-dsc": {
+        "id": "col-fe-dsc",
+        "tableId": "table-f-emergency",
+        "name": "dispatch_status_cd",
+        "comment": "",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 100,
+          "widthComment": 60,
+          "widthDataType": 75,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1780756995307,
+          "createAt": 1780756995307
+        }
+      },
+      "NkUjxfrnFoc0l2YcC3JZV": {
+        "id": "NkUjxfrnFoc0l2YcC3JZV",
+        "tableId": "table-patient-id",
+        "name": "comp_pat_hospital_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 116,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216042230,
+          "createAt": 1781216027058
+        }
+      },
+      "_brHlx1-nLPmkJFMdW8R6": {
+        "id": "_brHlx1-nLPmkJFMdW8R6",
+        "tableId": "table-doctor-id",
+        "name": "comp_doctor_hospital_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 134,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216252695,
+          "createAt": 1781216110975
+        }
+      },
+      "fwfeV6hG6vXDS6jg7Q1Jc": {
+        "id": "fwfeV6hG6vXDS6jg7Q1Jc",
+        "tableId": "table-doctor-id",
+        "name": "department_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 82,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216256236,
+          "createAt": 1781216134523
+        }
+      },
+      "KDsfuT9JNmasyLGFbD5cs": {
+        "id": "KDsfuT9JNmasyLGFbD5cs",
+        "tableId": "table-dept-id",
+        "name": "comp_dep_hos_id",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 96,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216357557,
+          "createAt": 1781216326543
+        }
+      },
+      "eLJouKDhbR4G1GOMHEjwa": {
+        "id": "eLJouKDhbR4G1GOMHEjwa",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "bed_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217024111,
+          "createAt": 1781216674357
+        }
+      },
+      "XO5LZFijG-DUHvjjmUsV6": {
+        "id": "XO5LZFijG-DUHvjjmUsV6",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "comp_bed_hos_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 96,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216686365,
+          "createAt": 1781216674834
+        }
+      },
+      "Htm-WJB9p1BhWfkdzUDhI": {
+        "id": "Htm-WJB9p1BhWfkdzUDhI",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "bed_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216690469,
+          "createAt": 1781216675263
+        }
+      },
+      "ODtSch_1AvE1XnGqEkxZH": {
+        "id": "ODtSch_1AvE1XnGqEkxZH",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "ward_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216693747,
+          "createAt": 1781216675445
+        }
+      },
+      "k7ggpaSqexPuCrkYn-h4N": {
+        "id": "k7ggpaSqexPuCrkYn-h4N",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "bed_number",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216700729,
+          "createAt": 1781216675623
+        }
+      },
+      "8Lj7qC9zxO_Wezi1s7Ay3": {
+        "id": "8Lj7qC9zxO_Wezi1s7Ay3",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "bed_type",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216703789,
+          "createAt": 1781216675793
+        }
+      },
+      "iW4nih7awP7vcj_AnXnAD": {
+        "id": "iW4nih7awP7vcj_AnXnAD",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "has_ventilitor",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216710324,
+          "createAt": 1781216675914
+        }
+      },
+      "fwKC_S6eS2ibnPHb6ZqMr": {
+        "id": "fwKC_S6eS2ibnPHb6ZqMr",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "has_monitor",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 67,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216718053,
+          "createAt": 1781216676060
+        }
+      },
+      "yIs1JBMfN3cqD_HpdH9HG": {
+        "id": "yIs1JBMfN3cqD_HpdH9HG",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "is_active",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216724685,
+          "createAt": 1781216712014
+        }
+      },
+      "t2E73blgh9uYodd6oJ1sy": {
+        "id": "t2E73blgh9uYodd6oJ1sy",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216712578,
+          "createAt": 1781216712578
+        }
+      },
+      "bCeUR8oxsE7zbZRLYP32J": {
+        "id": "bCeUR8oxsE7zbZRLYP32J",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216720795,
+          "createAt": 1781216720795
+        }
+      },
+      "0FNVko3Avj-RSHvlvkQcy": {
+        "id": "0FNVko3Avj-RSHvlvkQcy",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216780222,
+          "createAt": 1781216780221
+        }
+      },
+      "b9L1QtRapxcO3STxmVOb3": {
+        "id": "b9L1QtRapxcO3STxmVOb3",
+        "tableId": "table-wardbed-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216784636,
+          "createAt": 1781216784634
+        }
+      },
+      "qY53mAsVxol_P01pmmMf3": {
+        "id": "qY53mAsVxol_P01pmmMf3",
+        "tableId": "table-wardbed-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216838201,
+          "createAt": 1781216838201
+        }
+      },
+      "WKxylH8MEeSdVVItkTlCN": {
+        "id": "WKxylH8MEeSdVVItkTlCN",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781216850688,
+          "createAt": 1781216850688
+        }
+      },
+      "J6nMDQPVTZWkn1DMkKX3Z": {
+        "id": "J6nMDQPVTZWkn1DMkKX3Z",
+        "tableId": "table-wardbed-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217043673,
+          "createAt": 1781217043673
+        }
+      },
+      "-PAL_7hf78f_cDVORMGm7": {
+        "id": "-PAL_7hf78f_cDVORMGm7",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217045196,
+          "createAt": 1781217045196
+        }
+      },
+      "5uDmzFFZsWHp037Y72KLJ": {
+        "id": "5uDmzFFZsWHp037Y72KLJ",
+        "tableId": "74hFgjrtLanlqK0k41lEY",
+        "name": "ward_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534435499,
+          "createAt": 1781217058349
+        }
+      },
+      "VKuccBRJRTOUlo-M2saW1": {
+        "id": "VKuccBRJRTOUlo-M2saW1",
+        "tableId": "table-doctor-id",
+        "name": "dep_SK",
+        "comment": "",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534353514,
+          "createAt": 1781217107809
+        }
+      },
+      "0tcSS_WOzYoDfkr2tz6px": {
+        "id": "0tcSS_WOzYoDfkr2tz6px",
+        "tableId": "table-diag-id",
+        "name": "com_diag_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 70,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217153050,
+          "createAt": 1781217144697
+        }
+      },
+      "1qivLGjEDhCHYiL8UzCGD": {
+        "id": "1qivLGjEDhCHYiL8UzCGD",
+        "tableId": "table-diag-id",
+        "name": "diag_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534642881,
+          "createAt": 1781217159290
+        }
+      },
+      "kUbPpSVocK-sMm1Lc3fnf": {
+        "id": "kUbPpSVocK-sMm1Lc3fnf",
+        "tableId": "table-treat-id",
+        "name": "comp_treatment_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 104,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534645061,
+          "createAt": 1781217258476
+        }
+      },
+      "Ce13FXAECGd7kSzYDOJa6": {
+        "id": "Ce13FXAECGd7kSzYDOJa6",
+        "tableId": "table-treat-id",
+        "name": "treatment_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217277436,
+          "createAt": 1781217274553
+        }
+      },
+      "Gyna7TiLsmVZs8_w5VR-p": {
+        "id": "Gyna7TiLsmVZs8_w5VR-p",
+        "tableId": "table-treat-id",
+        "name": "diag_SK",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534461312,
+          "createAt": 1781217297802
+        }
+      },
+      "CE-VydsXIXeN180BqlVaT": {
+        "id": "CE-VydsXIXeN180BqlVaT",
+        "tableId": "table-treat-id",
+        "name": "treatment_cd",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217324856,
+          "createAt": 1781217317732
+        }
+      },
+      "wUtfzkQNLlmhLw4vc01Ma": {
+        "id": "wUtfzkQNLlmhLw4vc01Ma",
+        "tableId": "table-med-id",
+        "name": "com_med_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217414668,
+          "createAt": 1781217410237
+        }
+      },
+      "lEhoIfsSfY9i6mNScBR5r": {
+        "id": "lEhoIfsSfY9i6mNScBR5r",
+        "tableId": "table-med-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217416401,
+          "createAt": 1781217416401
+        }
+      },
+      "nfQ8HL0dk-Y7ZfeuvmVDi": {
+        "id": "nfQ8HL0dk-Y7ZfeuvmVDi",
+        "tableId": "table-amb-id",
+        "name": "plate_num",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217463754,
+          "createAt": 1781217458180
+        }
+      },
+      "KO26OGnrvRqFD2vYPROqK": {
+        "id": "KO26OGnrvRqFD2vYPROqK",
+        "tableId": "table-amb-id",
+        "name": "amb_type_cd",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 71,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217471807,
+          "createAt": 1781217465402
+        }
+      },
+      "FhWIJZaDe_LCLehkdsq-q": {
+        "id": "FhWIJZaDe_LCLehkdsq-q",
+        "tableId": "table-treatmeds-id",
+        "name": "medc_total",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217580532,
+          "createAt": 1781217577260
+        }
+      },
+      "o0c7jlhmCFCgUVhLiiaCG": {
+        "id": "o0c7jlhmCFCgUVhLiiaCG",
+        "tableId": "table-treatmeds-id",
+        "name": "medc_seq",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217585492,
+          "createAt": 1781217581356
+        }
+      },
+      "MEmuPfKbYfiPrm3qO9KZn": {
+        "id": "MEmuPfKbYfiPrm3qO9KZn",
+        "tableId": "table-treatmeds-id",
+        "name": "comp_medc_id",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 81,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217602805,
+          "createAt": 1781217593942
+        }
+      },
+      "QW-aqMeMw5VtYZQxrcoP7": {
+        "id": "QW-aqMeMw5VtYZQxrcoP7",
+        "tableId": "table-f-admission",
+        "name": "bed_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217759204,
+          "createAt": 1781217751472
+        }
+      },
+      "mITbiHen63b4fMADHCL7E": {
+        "id": "mITbiHen63b4fMADHCL7E",
+        "tableId": "table-f-admission",
+        "name": "bed_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217768123,
+          "createAt": 1781217768122
+        }
+      },
+      "zjTR6rV6f51oEZOIyRqmR": {
+        "id": "zjTR6rV6f51oEZOIyRqmR",
+        "tableId": "uxlElo1fP7k96x9_P0img",
+        "name": "Time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217796208,
+          "createAt": 1781217788517
+        }
+      },
+      "mBpGtAUhW2IpDjcTdnjHW": {
+        "id": "mBpGtAUhW2IpDjcTdnjHW",
+        "tableId": "uxlElo1fP7k96x9_P0img",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217798338,
+          "createAt": 1781217798338
+        }
+      },
+      "r-rAn1LR5ypMrGO5bFHKd": {
+        "id": "r-rAn1LR5ypMrGO5bFHKd",
+        "tableId": "table-f-admission",
+        "name": "Time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217818551,
+          "createAt": 1781217818550
+        }
+      },
+      "IIKwf7px-xY2TX-UiEPxW": {
+        "id": "IIKwf7px-xY2TX-UiEPxW",
+        "tableId": "table-f-emergency",
+        "name": "scene_arive_time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 112,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217915736,
+          "createAt": 1781217871837
+        }
+      },
+      "ZHUJi8FNO8zNi3IWEa5XI": {
+        "id": "ZHUJi8FNO8zNi3IWEa5XI",
+        "tableId": "table-f-emergency",
+        "name": "call_time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 64,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217898158,
+          "createAt": 1781217891102
+        }
+      },
+      "ogrhS_lxHAjPpOlTcCbEC": {
+        "id": "ogrhS_lxHAjPpOlTcCbEC",
+        "tableId": "table-f-emergency",
+        "name": "scene_arive_time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 107,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217926615,
+          "createAt": 1781217922571
+        }
+      },
+      "bD_EPTAKxcE0vLLyx8C1S": {
+        "id": "bD_EPTAKxcE0vLLyx8C1S",
+        "tableId": "table-f-emergency",
+        "name": "hospital_arrive_time_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 123,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781217954064,
+          "createAt": 1781217947606
+        }
+      },
+      "xcINGhw5It6FEa8IeovqU": {
+        "id": "xcINGhw5It6FEa8IeovqU",
+        "tableId": "table-treatmeds-id",
+        "name": "treatment_date_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 105,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781381632631,
+          "createAt": 1781381623775
+        }
+      },
+      "NjliOU__ldUeccJIXX8VL": {
+        "id": "NjliOU__ldUeccJIXX8VL",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781381660614,
+          "createAt": 1781381660614
+        }
+      },
+      "uumLVBY0PJ9dwSyX2_onx": {
+        "id": "uumLVBY0PJ9dwSyX2_onx",
+        "tableId": "table-treatmeds-id",
+        "name": "treatment_date_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 105,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781381663322,
+          "createAt": 1781381661284
+        }
+      },
+      "pV9XCDZP658dzU7fBjRKF": {
+        "id": "pV9XCDZP658dzU7fBjRKF",
+        "tableId": "table-f-visit",
+        "name": "is_admission ",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781381681767,
+          "createAt": 1781381680791
+        }
+      },
+      "8ZPBWre7tKx2eAM3FYhxE": {
+        "id": "8ZPBWre7tKx2eAM3FYhxE",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382278360,
+          "createAt": 1781382278359
+        }
+      },
+      "mp4sjmcuSNnde1MN0RvOU": {
+        "id": "mp4sjmcuSNnde1MN0RvOU",
+        "tableId": "table-treatmeds-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382279484,
+          "createAt": 1781382279483
+        }
+      },
+      "FeZ19iZvNoELdkgbFhdQv": {
+        "id": "FeZ19iZvNoELdkgbFhdQv",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382290942,
+          "createAt": 1781382290942
+        }
+      },
+      "Po510EuoSwMF9wMP9ND04": {
+        "id": "Po510EuoSwMF9wMP9ND04",
+        "tableId": "table-treatmeds-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382292906,
+          "createAt": 1781382292906
+        }
+      },
+      "KZksQmerqx7dUqO-2Sk11": {
+        "id": "KZksQmerqx7dUqO-2Sk11",
+        "tableId": "table-treatmeds-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382310562,
+          "createAt": 1781382310562
+        }
+      },
+      "WGlcvMStbEfFPP72Zwdzo": {
+        "id": "WGlcvMStbEfFPP72Zwdzo",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382311160,
+          "createAt": 1781382311160
+        }
+      },
+      "xFDuJw73MZVGkucOT4EvU": {
+        "id": "xFDuJw73MZVGkucOT4EvU",
+        "tableId": "table-treatmeds-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382318798,
+          "createAt": 1781382318797
+        }
+      },
+      "bEK3FDMa7X8xSuBKnC1VH": {
+        "id": "bEK3FDMa7X8xSuBKnC1VH",
+        "tableId": "table-treatmeds-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382334515,
+          "createAt": 1781382334515
+        }
+      },
+      "WgvlJHwi2bx-PnA97GvYd": {
+        "id": "WgvlJHwi2bx-PnA97GvYd",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382335998,
+          "createAt": 1781382335998
+        }
+      },
+      "dG_wgyhNM0MHQ8CHYBC_H": {
+        "id": "dG_wgyhNM0MHQ8CHYBC_H",
+        "tableId": "table-date-id",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382360486,
+          "createAt": 1781382340499
+        }
+      },
+      "Tx-dXQ4ZTc4tYlVzRECJr": {
+        "id": "Tx-dXQ4ZTc4tYlVzRECJr",
+        "tableId": "table-treatmeds-id",
+        "name": "treatment_date_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 105,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382350573,
+          "createAt": 1781382341265
+        }
+      },
+      "ZcsJDcMkh-YG0ND9WqMt2": {
+        "id": "ZcsJDcMkh-YG0ND9WqMt2",
+        "tableId": "table-date-id",
+        "name": "Date_SK",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382399101,
+          "createAt": 1781382371360
+        }
+      },
+      "VbVz8Tc5kCSwjnzGgyA8q": {
+        "id": "VbVz8Tc5kCSwjnzGgyA8q",
+        "tableId": "table-treatmeds-id",
+        "name": "treatment_date_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 99,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781382416226,
+          "createAt": 1781382379379
+        }
+      },
+      "omUcTsCYxglg0h3sH9doY": {
+        "id": "omUcTsCYxglg0h3sH9doY",
+        "tableId": "table-f-visit",
+        "name": "checkout_date_sk",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 95,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1781534147362,
+          "createAt": 1781534135759
+        }
+      }
+    },
+    "relationshipEntities": {
+      "r1": {
+        "id": "r1",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-hospital-id",
+          "columnIds": [
+            "col-hosp-sk"
+          ],
+          "x": 2107.147519054164,
+          "y": 534.5568060852651,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-dept-id",
+          "columnIds": [
+            "col-dept-hsk"
+          ],
+          "x": 1860.2451289443266,
+          "y": 437.7853344277309,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r2": {
+        "id": "r2",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-dept-id",
+          "columnIds": [
+            "col-dept-sk"
+          ],
+          "x": 1706.2451289443266,
+          "y": 437.7853344277309,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "col-wb-dsk"
+          ],
+          "x": 1449.6700248017055,
+          "y": 419.5373094956555,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r3": {
+        "id": "r3",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-treat-id",
+          "columnIds": [
+            "col-tr-sk"
+          ],
+          "x": 1800.540778439925,
+          "y": 1835.4098387814454,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "col-tm-tsk"
+          ],
+          "x": 2006.9466,
+          "y": 1808.7458,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r4": {
+        "id": "r4",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-med-id",
+          "columnIds": [
+            "col-med-sk"
+          ],
+          "x": 1952.2670023114563,
+          "y": 2031.6856925113525,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "col-tm-msk"
+          ],
+          "x": 2089.9466,
+          "y": 1956.7458,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r5": {
+        "id": "r5",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1773.1214479211944,
+          "y": 1428.2521003943968,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-dsk"
+          ],
+          "x": 1500.6099984761904,
+          "y": 1570.1245181184436,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r6": {
+        "id": "r6",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-patient-id",
+          "columnIds": [
+            "col-pat-sk"
+          ],
+          "x": 1940.588508974896,
+          "y": 1302.7280647413781,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-psk"
+          ],
+          "x": 1500.6099984761904,
+          "y": 1455.4578514517768,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r7": {
+        "id": "r7",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-doctor-id",
+          "columnIds": [
+            "col-doc-sk"
+          ],
+          "x": 1244.985212430205,
+          "y": 1283.7964705430923,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-docsk"
+          ],
+          "x": 1385.8599984761904,
+          "y": 1398.1245181184433,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r8": {
+        "id": "r8",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-hospital-id",
+          "columnIds": [
+            "col-hosp-sk"
+          ],
+          "x": 2066.397519054164,
+          "y": 758.5568060852651,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-hsk"
+          ],
+          "x": 1462.3599984761904,
+          "y": 1398.1245181184433,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r9": {
+        "id": "r9",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-diag-id",
+          "columnIds": [
+            "col-diag-sk"
+          ],
+          "x": 1356.9736756015652,
+          "y": 1814.9530426284064,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-diak"
+          ],
+          "x": 1385.8599984761904,
+          "y": 1742.1245181184433,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r10": {
+        "id": "r10",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-treat-id",
+          "columnIds": [
+            "col-tr-sk"
+          ],
+          "x": 1638.540778439925,
+          "y": 1779.4098387814454,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "col-fv-trsk"
+          ],
+          "x": 1462.3599984761904,
+          "y": 1742.1245181184433,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r11": {
+        "id": "r11",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1802.6214479211944,
+          "y": 1372.2521003943968,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-adsk"
+          ],
+          "x": 1527.7217115768535,
+          "y": 1053.1796442884593,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995308,
+          "createAt": 1780756995308
+        }
+      },
+      "r12": {
+        "id": "r12",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1861.6214479211944,
+          "y": 1372.2521003943968,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-ddsk"
+          ],
+          "x": 1594.1217115768536,
+          "y": 1053.1796442884593,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r13": {
+        "id": "r13",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-patient-id",
+          "columnIds": [
+            "col-pat-sk"
+          ],
+          "x": 1853.588508974896,
+          "y": 1106.7280647413781,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-psk"
+          ],
+          "x": 1560.9217115768536,
+          "y": 1053.1796442884593,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r14": {
+        "id": "r14",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-doctor-id",
+          "columnIds": [
+            "col-doc-sk"
+          ],
+          "x": 1340.985212430205,
+          "y": 1147.7964705430923,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-docsk"
+          ],
+          "x": 1461.3217115768534,
+          "y": 1053.1796442884593,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r15": {
+        "id": "r15",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-hospital-id",
+          "columnIds": [
+            "col-hosp-sk"
+          ],
+          "x": 2025.6475190541641,
+          "y": 646.5568060852651,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-hsk"
+          ],
+          "x": 1610.7217115768533,
+          "y": 857.1796442884593,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r16": {
+        "id": "r16",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-dept-id",
+          "columnIds": [
+            "col-dept-sk"
+          ],
+          "x": 1821.7451289443266,
+          "y": 537.785334427731,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-dsk"
+          ],
+          "x": 1569.2217115768533,
+          "y": 661.1796442884593,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r17": {
+        "id": "r17",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "col-wb-sk"
+          ],
+          "x": 1409.6700248017055,
+          "y": 555.5373094956556,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "col-fa-wbsk"
+          ],
+          "x": 1486.2217115768533,
+          "y": 661.1796442884593,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r18": {
+        "id": "r18",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-patient-id",
+          "columnIds": [
+            "col-pat-sk"
+          ],
+          "x": 2027.588508974896,
+          "y": 1106.7280647413781,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-psk"
+          ],
+          "x": 2281.38532590443,
+          "y": 1173.7939640011734,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r19": {
+        "id": "r19",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-amb-id",
+          "columnIds": [
+            "col-amb-sk"
+          ],
+          "x": 2377.214773339874,
+          "y": 982.999206813685,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-amsk"
+          ],
+          "x": 2402.051992571097,
+          "y": 1173.7939640011734,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r20": {
+        "id": "r20",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-hospital-id",
+          "columnIds": [
+            "col-hosp-sk"
+          ],
+          "x": 2147.897519054164,
+          "y": 758.5568060852651,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-hsk"
+          ],
+          "x": 2341.7186592377634,
+          "y": 1173.7939640011734,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r21": {
+        "id": "r21",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1891.1214479211944,
+          "y": 1409.5854337277303,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-cdsk"
+          ],
+          "x": 2251.218659237763,
+          "y": 1444.4606306678397,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r22": {
+        "id": "r22",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1891.1214479211944,
+          "y": 1484.252100394397,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-sadsk"
+          ],
+          "x": 2251.218659237763,
+          "y": 1521.793964001173,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "r23": {
+        "id": "r23",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 1,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "col-date-sk"
+          ],
+          "x": 1891.1214479211944,
+          "y": 1558.9187670610638,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "col-fe-hadsk"
+          ],
+          "x": 2251.218659237763,
+          "y": 1599.1272973345062,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1780756995309,
+          "createAt": 1780756995309
+        }
+      },
+      "9ZDO8XDjTcSIKge4eFI4M": {
+        "id": "9ZDO8XDjTcSIKge4eFI4M",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "74hFgjrtLanlqK0k41lEY",
+          "columnIds": [
+            "0FNVko3Avj-RSHvlvkQcy"
+          ],
+          "x": 2728.974,
+          "y": 352.6991,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "b9L1QtRapxcO3STxmVOb3"
+          ],
+          "x": 2609.9519,
+          "y": 304.0315,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1781216784642,
+          "createAt": 1781216784642
+        }
+      },
+      "owF_LoFFvwsYr-JNTfqwv": {
+        "id": "owF_LoFFvwsYr-JNTfqwv",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "qY53mAsVxol_P01pmmMf3"
+          ],
+          "x": 2588.6276,
+          "y": 325.65319999999997,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "74hFgjrtLanlqK0k41lEY",
+          "columnIds": [
+            "WKxylH8MEeSdVVItkTlCN"
+          ],
+          "x": 2793.4877,
+          "y": 502.0142,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781216850688,
+          "createAt": 1781216850688
+        }
+      },
+      "f_ReCBChHiWJTn4IgQMEU": {
+        "id": "f_ReCBChHiWJTn4IgQMEU",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "J6nMDQPVTZWkn1DMkKX3Z"
+          ],
+          "x": 2588.6276,
+          "y": 325.65319999999997,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "74hFgjrtLanlqK0k41lEY",
+          "columnIds": [
+            "-PAL_7hf78f_cDVORMGm7"
+          ],
+          "x": 2793.4877,
+          "y": 502.0142,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781217045196,
+          "createAt": 1781217045196
+        }
+      },
+      "jXZeDL_S77oxt5z8xV60Q": {
+        "id": "jXZeDL_S77oxt5z8xV60Q",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-wardbed-id",
+          "columnIds": [
+            "col-wb-wid"
+          ],
+          "x": 1329.6700248017055,
+          "y": 555.5373094956556,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "74hFgjrtLanlqK0k41lEY",
+          "columnIds": [
+            "5uDmzFFZsWHp037Y72KLJ"
+          ],
+          "x": 1114.3089445494284,
+          "y": 615.1324590930411,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781217058349,
+          "createAt": 1781217058349
+        }
+      },
+      "EzCvuF0FrOTvbmryk2w3W": {
+        "id": "EzCvuF0FrOTvbmryk2w3W",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-dept-id",
+          "columnIds": [
+            "col-dept-id"
+          ],
+          "x": 1744.7451289443266,
+          "y": 537.785334427731,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-doctor-id",
+          "columnIds": [
+            "VKuccBRJRTOUlo-M2saW1"
+          ],
+          "x": 1244.985212430205,
+          "y": 1011.7964705430923,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781217107810,
+          "createAt": 1781217107810
+        }
+      },
+      "YNnXPdAJjrvLMBOBgVkoE": {
+        "id": "YNnXPdAJjrvLMBOBgVkoE",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-diag-id",
+          "columnIds": [
+            "1qivLGjEDhCHYiL8UzCGD"
+          ],
+          "x": 1434.9736756015652,
+          "y": 1902.9530426284064,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-treat-id",
+          "columnIds": [
+            "Gyna7TiLsmVZs8_w5VR-p"
+          ],
+          "x": 1638.540778439925,
+          "y": 1891.4098387814454,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1781217297803,
+          "createAt": 1781217297803
+        }
+      },
+      "1wQdoIW8QUF3qY6LaXxnK": {
+        "id": "1wQdoIW8QUF3qY6LaXxnK",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "74hFgjrtLanlqK0k41lEY",
+          "columnIds": [
+            "eLJouKDhbR4G1GOMHEjwa"
+          ],
+          "x": 1191.3089445494284,
+          "y": 751.1324590930411,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "mITbiHen63b4fMADHCL7E"
+          ],
+          "x": 1444.7217115768533,
+          "y": 857.1796442884593,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1781217768123,
+          "createAt": 1781217768123
+        }
+      },
+      "EjkRaUgWMKyz07qLjl6lo": {
+        "id": "EjkRaUgWMKyz07qLjl6lo",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "uxlElo1fP7k96x9_P0img",
+          "columnIds": [
+            "zjTR6rV6f51oEZOIyRqmR"
+          ],
+          "x": 1578.774965938356,
+          "y": 1179.1844758232573,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-admission",
+          "columnIds": [
+            "r-rAn1LR5ypMrGO5bFHKd"
+          ],
+          "x": 1494.5217115768535,
+          "y": 1053.1796442884593,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1781217818551,
+          "createAt": 1781217818551
+        }
+      },
+      "pukwSlnxWsV1HV0xexs_h": {
+        "id": "pukwSlnxWsV1HV0xexs_h",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "uxlElo1fP7k96x9_P0img",
+          "columnIds": [
+            "zjTR6rV6f51oEZOIyRqmR"
+          ],
+          "x": 1696.774965938356,
+          "y": 1152.5178091565908,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "ZHUJi8FNO8zNi3IWEa5XI"
+          ],
+          "x": 2251.218659237763,
+          "y": 1212.46063066784,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1781217891103,
+          "createAt": 1781217891103
+        }
+      },
+      "kVHTMEN4Wfro0cnehWbs1": {
+        "id": "kVHTMEN4Wfro0cnehWbs1",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "uxlElo1fP7k96x9_P0img",
+          "columnIds": [
+            "zjTR6rV6f51oEZOIyRqmR"
+          ],
+          "x": 1696.774965938356,
+          "y": 1179.1844758232576,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "ogrhS_lxHAjPpOlTcCbEC"
+          ],
+          "x": 2251.218659237763,
+          "y": 1289.7939640011732,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1781217922571,
+          "createAt": 1781217922571
+        }
+      },
+      "39BYJPjTCThtZiCFXvw5n": {
+        "id": "39BYJPjTCThtZiCFXvw5n",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "uxlElo1fP7k96x9_P0img",
+          "columnIds": [
+            "zjTR6rV6f51oEZOIyRqmR"
+          ],
+          "x": 1696.774965938356,
+          "y": 1205.8511424899243,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "table-f-emergency",
+          "columnIds": [
+            "bD_EPTAKxcE0vLLyx8C1S"
+          ],
+          "x": 2251.218659237763,
+          "y": 1367.1272973345065,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1781217947606,
+          "createAt": 1781217947606
+        }
+      },
+      "i8hxQOq_KzTgOgrJL83vi": {
+        "id": "i8hxQOq_KzTgOgrJL83vi",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "NjliOU__ldUeccJIXX8VL"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1256.0593697911142,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "uumLVBY0PJ9dwSyX2_onx"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781381661284,
+          "createAt": 1781381661284
+        }
+      },
+      "fowoWGMqET45FGkt1hLfy": {
+        "id": "fowoWGMqET45FGkt1hLfy",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "8ZPBWre7tKx2eAM3FYhxE"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1256.0593697911142,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "mp4sjmcuSNnde1MN0RvOU"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781382279484,
+          "createAt": 1781382279484
+        }
+      },
+      "qKd2GD-07iJSBRiSn1_Jd": {
+        "id": "qKd2GD-07iJSBRiSn1_Jd",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "FeZ19iZvNoELdkgbFhdQv"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1256.0593697911142,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "Po510EuoSwMF9wMP9ND04"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781382292906,
+          "createAt": 1781382292906
+        }
+      },
+      "NQjJeW0oIIgpZMshaDpLU": {
+        "id": "NQjJeW0oIIgpZMshaDpLU",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "KZksQmerqx7dUqO-2Sk11"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "WGlcvMStbEfFPP72Zwdzo"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1280.0593697911142,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1781382311160,
+          "createAt": 1781382311160
+        }
+      },
+      "1RiUJOM99fqNOY0j5VFkz": {
+        "id": "1RiUJOM99fqNOY0j5VFkz",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "FeZ19iZvNoELdkgbFhdQv"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1280.0593697911142,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "xFDuJw73MZVGkucOT4EvU"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781382318798,
+          "createAt": 1781382318798
+        }
+      },
+      "Fgf-zNZmHw6HUZrrn-TKa": {
+        "id": "Fgf-zNZmHw6HUZrrn-TKa",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "bEK3FDMa7X8xSuBKnC1VH"
+          ],
+          "x": 2196.009107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "WgvlJHwi2bx-PnA97GvYd"
+          ],
+          "x": 1438.6060850108959,
+          "y": 1304.0593697911142,
+          "direction": 8
+        },
+        "meta": {
+          "updateAt": 1781382335998,
+          "createAt": 1781382335998
+        }
+      },
+      "GN0KE8HNf1cw4uJcawwHl": {
+        "id": "GN0KE8HNf1cw4uJcawwHl",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "dG_wgyhNM0MHQ8CHYBC_H"
+          ],
+          "x": 1468.1060850108959,
+          "y": 1256.0593697911142,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "Tx-dXQ4ZTc4tYlVzRECJr"
+          ],
+          "x": 2217.509107922349,
+          "y": 1667.4415333214363,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781382341265,
+          "createAt": 1781382341265
+        }
+      },
+      "L-Dk4XzGfz0tZre1d62Z8": {
+        "id": "L-Dk4XzGfz0tZre1d62Z8",
+        "identification": false,
+        "relationshipType": 2,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "ZcsJDcMkh-YG0ND9WqMt2"
+          ],
+          "x": 1832.1214479211944,
+          "y": 1596.2521003943968,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "table-treatmeds-id",
+          "columnIds": [
+            "VbVz8Tc5kCSwjnzGgyA8q"
+          ],
+          "x": 2089.9466,
+          "y": 1660.7458,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1781382379379,
+          "createAt": 1781382379379
+        }
+      },
+      "GW7ZjUswMwEzYawmtdSeN": {
+        "id": "GW7ZjUswMwEzYawmtdSeN",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "table-date-id",
+          "columnIds": [
+            "ZcsJDcMkh-YG0ND9WqMt2"
+          ],
+          "x": 1773.1214479211944,
+          "y": 1540.2521003943968,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "table-f-visit",
+          "columnIds": [
+            "omUcTsCYxglg0h3sH9doY"
+          ],
+          "x": 1500.6099984761904,
+          "y": 1684.7911847851103,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1781534135759,
+          "createAt": 1781534135759
+        }
+      }
+    },
+    "indexEntities": {
+      "OxMUZQ6h8z-20mG1Oq0Sl": {
+        "id": "OxMUZQ6h8z-20mG1Oq0Sl",
+        "name": "",
+        "tableId": "table-f-admission",
+        "indexColumnIds": [
+          "N7HfS19_udMKigyjh8UMC"
+        ],
+        "seqIndexColumnIds": [
+          "N7HfS19_udMKigyjh8UMC"
+        ],
+        "unique": false,
+        "meta": {
+          "updateAt": 1781381867550,
+          "createAt": 1781381847076
+        }
+      },
+      "kjzp4zmjnuPI8AVGmIREr": {
+        "id": "kjzp4zmjnuPI8AVGmIREr",
+        "name": "",
+        "tableId": "table-f-admission",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1781381848417,
+          "createAt": 1781381848417
+        }
+      },
+      "isy4xDyUlx6py40n0QZXo": {
+        "id": "isy4xDyUlx6py40n0QZXo",
+        "name": "",
+        "tableId": "table-f-admission",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": true,
+        "meta": {
+          "updateAt": 1781381871748,
+          "createAt": 1781381870422
+        }
+      },
+      "NdPBXeRn0sP6fuZrvJSkV": {
+        "id": "NdPBXeRn0sP6fuZrvJSkV",
+        "name": "",
+        "tableId": "table-f-admission",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1781381874877,
+          "createAt": 1781381874877
+        }
+      }
+    },
+    "indexColumnEntities": {
+      "N7HfS19_udMKigyjh8UMC": {
+        "id": "N7HfS19_udMKigyjh8UMC",
+        "indexId": "OxMUZQ6h8z-20mG1Oq0Sl",
+        "columnId": "col-fa-ask",
+        "orderType": 1,
+        "meta": {
+          "updateAt": 1781381852601,
+          "createAt": 1781381852601
+        }
+      }
+    },
+    "memoEntities": {}
+  }
+}
